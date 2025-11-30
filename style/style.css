@@ -1,0 +1,76 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f2f2f2;
+}
+
+.card {
+  background: #ffffff;
+  width: 350px;
+  margin: 60px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+h1 {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+
+input[type=number] {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background: #007bff;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+.result {
+  margin-top: 15px;
+  padding: 10px;
+  background: #e7f1ff;
+  border: 1px solid #bcd0ff;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.error {
+  margin-top: 15px;
+  padding: 10px;
+  background: #ffe7e7;
+  border: 1px solid #ffbcbc;
+  border-radius: 4px;
+  color: #a80000;
+  font-size: 14px;
+}
+
+.hint {
+  margin-top: 10px;
+  font-size: 12px;
+  color: #555;
+}
